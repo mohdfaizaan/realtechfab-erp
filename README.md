@@ -14,6 +14,22 @@ An ongoing ERP project for aluminium fabrication workflows. The goal is to repla
 | Distribution | Windows executable and installer build workflow |
 | Quality | Dedicated test projects and implementation in active development |
 
+## Implemented areas (source reviewed)
+
+| Workflow | Examples |
+| :--- | :--- |
+| Accounting | Purchase and credit bills, invoices, journals, vouchers, ledgers, trial balance, reconciliation |
+| Fabrication projects | Measured estimates, quotations, indents, deliveries, workshop job sheets, project expenses |
+| Operations | Master material catalogue, search, attendance, overtime, payroll, advances, opportunities pipeline |
+| Documents | Printable PDF business documents |
+| Resilience | Local offline store and queue, synchronization recovery, access-control logic |
+
+The codebase includes tests for accounting, numbering, printable output, offline handling, process locking and package integrity. Those tests have not been run as part of this portfolio review; deployment, performance and statutory compliance are not asserted.
+
+## Example workflow (fictional data)
+
+A fabrication team records a supplier bill, links the expense to a sample project, prepares an estimate and workshop sheet, and queues a local draft if the network is unavailable.
+
 ## Design priorities
 
 - Organize everyday fabrication workflows in a single application, with inventory, purchasing, quotations and reporting as core product goals.
